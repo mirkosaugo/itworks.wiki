@@ -2,6 +2,7 @@ itworks
 =======
 an easy localhost luncher :)
 
+![](http://wearezaion.com/img/screen1.png)
 
 It works! is a simple php file (with his small folder dependency) for a cool Directory Listings in your localhost url.
 
