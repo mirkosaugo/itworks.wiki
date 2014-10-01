@@ -1,6 +1,6 @@
 itworks
 =======
-an easy localhost luncher :)
+an easy localhost launcher :)
 
 ![](http://wearezaion.com/img/screen3.png)
 
@@ -10,7 +10,7 @@ It works! is a simple php file (with his small folder dependency) for a cool Dir
 
 ### Installation:
 
-Copy the source ('index.php' and the folfer '__sources') in your localhost root directory.
+Copy the source ('index.php' and the folder '__sources') in your localhost root directory.
 
 ***
 
