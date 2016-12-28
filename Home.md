@@ -42,4 +42,4 @@ Inside your project folder create a .json file called 'itworks.json' (view the d
 
           `null = folder name;`
           
-An easy project made by Mirko Saugo [@wearezaion](http://wearezaion.com)
+An easy project made by Mirko Saugo [@himynameismirko](http://mynameismirko.it)
